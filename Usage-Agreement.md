@@ -1,0 +1,5 @@
+This software is open source and provided free of charge to all who seek to enliven and support a free, inclusive, democratic process regardless of political leaning.
+
+The license will be immediately revoked without notice for groups or individuals who use the platform for to support discriminatory, derogatory, non-inclusive political aims. This standard is defined as offensive to any reasonable citizen who values an inclusive, open, and non-discriminatory society. The judgement of the adherence to this standard will be determined solely by the authors of this software and the parties those authors wish to consult. The majority decision maker is the founding author of this software and the founding author will break any ties when the group is deadlocked.
+
+Basically if you are not an asshole, care about building strong, inclusive communities, then the framework is yours to use. If you preach hate and bigotry, then fuck off.
